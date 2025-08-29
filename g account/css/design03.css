@@ -1,0 +1,141 @@
+/* start globel rules */
+* {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    padding: 0px;
+    margin: 0px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "work sans", sans-serif;
+    background-color: rgb(145, 145, 145);
+    min-height: 900px;
+    max-width: 1140px;
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+    padding-left: 100px;
+    padding-right: 100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* small */
+@media(min-width:768px) {
+    .contnainer {
+        width: 750px;
+    }
+}
+
+/* meduim */
+@media(min-width:992px) {
+    .contnainer {
+        width: 970px;
+    }
+}
+
+/* large */
+@media(min-width:1200px) {
+    .contnainer {
+        width: 1170px;
+    }
+}
+
+/* end globel rules */
+/* start header */
+.parent {
+    width: 800px;
+    height: 850px;
+    margin-top: 70px;
+    margin-left: 200px;
+    margin-right: auto;
+    border-radius: 30px;
+    background-color: white;
+}
+
+h1 {
+    margin-left: 200px;
+    -webkit-box-reflect: below -15px linear-gradient(transparent, rgb(287 243 195 / 25%));
+    margin-bottom: 100px;
+    padding-top: 70px;
+    font-size: 45px;
+}
+
+.in input {
+    width: 340px;
+    height: 70px;
+    border-radius: 15px;
+    background-color: #dcdcdc;
+    padding: 20px;
+    font-size: 18px;
+}
+
+.in div {
+    padding-top: 10px;
+    margin-bottom: 50px;
+    margin-left: 90px;
+}
+
+.diff {
+    height: 100px;
+    margin-left: 280px;
+    padding-top: 25px;
+}
+
+.diff button {
+    width: 180px;
+    height: 65px;
+    margin-right: 60px;
+    color: black;
+    border-radius: 20px;
+}
+
+.result {
+    margin-top: 40px;
+    margin-left: 375px;
+}
+
+.element {
+    border: 5px solid rgb(236, 255, 31);
+    width: 200px;
+    height: 40px;
+    background: #ffffff;
+    border-radius: 9px;
+    margin-left: 50px;
+}
+
+.result p {
+    font-size: 25px;
+}
+
+button.b01 {
+    background-color: yellow;
+    font-size: 20px;
+}
+
+button.b02 {
+    background-color: #9a9a9a;
+    font-size: 20px;
+}
+
+
+button.b01:hover {
+    background-color: #ecff5f;
+    transform: scale(1.05);
+    font-weight: bold;
+}
+
+button.b02:hover {
+    background-color: #737373;
+    transform: scale(1.05);
+    font-weight: bold;
+}
